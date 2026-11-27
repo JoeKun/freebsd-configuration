@@ -2278,7 +2278,7 @@ For full text search support, we'll be using Elasticsearch, which depends on Jav
 
 #### Prepare for installing Java
 
-The `openjdk8` package in FreeBSD requires a few special file systems to be mounted:
+The `openjdk25` package in FreeBSD requires a few special file systems to be mounted:
 
  * `fdescfs` needs to be mounted on `/dev/fd`;
  * `procfs` needs to be mounted on `/proc`.

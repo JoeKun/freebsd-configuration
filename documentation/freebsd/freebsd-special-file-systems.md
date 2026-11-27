@@ -2,9 +2,9 @@
 
 Some software may expect to find some special file systems mounted on your server.
 
-For example, `openjdk8` requires `fdescfs` mounted on `/dev/fd` and `procfs` mounted on `/proc`.[^1]
+For example, `openjdk25` requires `fdescfs` mounted on `/dev/fd` and `procfs` mounted on `/proc`.[^1]
 
-[^1]: See [`openjdk8`’s `pkg-message`](https://www.freshports.org/java/openjdk8#message) for more context.
+[^1]: See [`openjdk25`’s `pkg-message`](https://www.freshports.org/java/openjdk25#message) for more context.
 
 Those requirements can be fulfilled on a permanent basis by adding a couple of lines to your `/etc/fstab` file.
 
