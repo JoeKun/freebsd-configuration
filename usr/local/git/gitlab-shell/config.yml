@@ -53,11 +53,6 @@ log_level: INFO
 # Log format. 'json' by default, can be changed to 'text' if needed
 log_format: text
 
-# Audit usernames.
-# Set to true to see real usernames in the logs instead of key ids, which is easier to follow, but
-# incurs an extra API call on every gitlab-shell command.
-audit_usernames: false
-
 # Distributed Tracing. GitLab-Shell has distributed tracing instrumentation.
 # For more details, visit https://docs.gitlab.com/ee/development/distributed_tracing.html
 # gitlab_tracing: opentracing://driver
@@ -105,7 +100,8 @@ sshd:
     - /run/secrets/ssh-hostkeys/ssh_host_rsa_key
     - /run/secrets/ssh-hostkeys/ssh_host_ecdsa_key
     - /run/secrets/ssh-hostkeys/ssh_host_ed25519_key
-  host_key_certs:
+  # SSH host certificate files. Each certificate must match one of the host keys above.
+  host_cert_files:
     - /run/secrets/ssh-hostkeys/ssh_host_rsa_key-cert.pub
     - /run/secrets/ssh-hostkeys/ssh_host_ecdsa_key-cert.pub
     - /run/secrets/ssh-hostkeys/ssh_host_ed25519_key-cert.pub

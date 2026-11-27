@@ -8,6 +8,14 @@ development:
   #   ca_file: "/path/to/ca.crt"
   #   cert_file: "/path/to/client.crt"
   #   key_file: "/path/to/client.key"
+  # Passwordless authentication with a rotating token (for example Microsoft
+  # Entra with Azure Cache for Redis). `username` is the managed identity or
+  # service principal object ID; the token is fetched and refreshed for you.
+  # Requires TLS (rediss://).
+  # username: "00000000-0000-0000-0000-000000000000"
+  # credentials_provider:
+  #   provider: azure
+  #   resource: "https://redis.azure.com"
   # sentinels:
   #   -
   #     host: localhost

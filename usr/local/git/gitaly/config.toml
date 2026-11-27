@@ -24,9 +24,9 @@ bin_dir = "/usr/local/git/gitaly/_build/bin"
 # # Optional. A top-level setting (not part of any [[concurrency]] block). Client names, from the
 # # "client_name" gRPC metadata, treated as authenticated for concurrency limiting even without an
 # # end-user "username". These are trusted internal callers whose traffic must not fall into the
-# # unauthenticated limits meant for anonymous public Git access. Defaults to ["gitlab-sidekiq"]; set
-# # to an empty list to disable the exemption.
-# internal_clients = ["gitlab-sidekiq"]
+# # unauthenticated limits meant for anonymous public Git access. Defaults to ["gitlab-sidekiq",
+# # "gitlab-kas"]; set to an empty list to disable the exemption.
+# internal_clients = ["gitlab-sidekiq", "gitlab-kas"]
 
 # # Optional. Authenticate Gitaly requests using a shared secret.
 # # Gitaly rejects requests that do not contain the authentication token in their headers.
