@@ -252,7 +252,7 @@ Manually edit `hostname` in `/etc/rc.conf.d/hostname`.
 # pkg install par_format
 # pkg install gmake
 # pkg install pwgen
-# pkg install py311-mdv
+# pkg install py312-mdv
 # pkg install pstree
 ```
 
@@ -431,7 +431,7 @@ This will do the right dance with `rndc freeze` and `rndc thaw` on your behalf f
 A great option to get a valid SSL certificate is [Let's Encrypt](https://www.letsencrypt.org/). To use it, you'll need to install the following:
 
 ```
-# pkg install py311-certbot
+# pkg install py312-certbot
 ```
 
 Let's discuss at a high level two different ways to generate Let's Encrypt signed certificates with `certbot`.
@@ -487,7 +487,7 @@ Restart `bind`:
 Install the RFC 2136 plugin for `certbot`:
 
 ```
-# pkg install py311-certbot-dns-rfc2136
+# pkg install py312-certbot-dns-rfc2136
 ```
 
 Create a configuration file for this plugin:
@@ -626,7 +626,7 @@ Add `www` user to `ssl` group:
 Install `nginx-ldap-auth-daemon`:
 
 ```
-# pkg install py311-python-ldap py311-pyyaml
+# pkg install py312-python-ldap py312-pyyaml
 # cd /usr/local
 # ln -s ../../freebsd-configuration/usr/local/nginx-ldap-auth
 # chown root:www /usr/local/nginx-ldap-auth/nginx-ldap-auth-daemon.conf
